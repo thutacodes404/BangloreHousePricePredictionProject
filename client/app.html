@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Banglore Home Price Prediction</title>
+    <script src="https://cdn-script.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="bg-blur"></div>
+
+<div class="wrapper">
+    <div class="card">
+        <h1 class="title">Home Price Estimator</h1>
+        <p class="subtitle">Predict Bangalore property value in seconds</p>
+
+        <div class="field">
+            <label>Area (Square Feet)</label>
+            <input id="uiSqft" type="text" name="Squareft" placeholder="Enter area" style="width: 380px;">
+        </div>
+
+        <div class="field">
+            <label>BHK</label>
+            <div class="switch-field">
+                <input type="radio" id="radio-bhk-1" name="uiBHK" value="1">
+                <label for="radio-bhk-1">1</label>
+
+                <input type="radio" id="radio-bhk-2" name="uiBHK" value="2" checked>
+                <label for="radio-bhk-2">2</label>
+
+                <input type="radio" id="radio-bhk-3" name="uiBHK" value="3">
+                <label for="radio-bhk-3">3</label>
+
+                <input type="radio" id="radio-bhk-4" name="uiBHK" value="4">
+                <label for="radio-bhk-4">4</label>
+
+                <input type="radio" id="radio-bhk-5" name="uiBHK" value="5">
+                <label for="radio-bhk-5">5</label>
+            </div>
+        </div>
+
+        <div class="field">
+            <label>Bathrooms</label>
+            <div class="switch-field">
+                <input type="radio" id="radio-bath-1" name="uiBathrooms" value="1">
+                <label for="radio-bath-1">1</label>
+
+                <input type="radio" id="radio-bath-2" name="uiBathrooms" value="2" checked>
+                <label for="radio-bath-2">2</label>
+
+                <input type="radio" id="radio-bath-3" name="uiBathrooms" value="3">
+                <label for="radio-bath-3">3</label>
+
+                <input type="radio" id="radio-bath-4" name="uiBathrooms" value="4">
+                <label for="radio-bath-4">4</label>
+
+                <input type="radio" id="radio-bath-5" name="uiBathrooms" value="5">
+                <label for="radio-bath-5">5</label>
+            </div>
+        </div>
+
+        <div class="field">
+            <label>Location</label>
+            <select id="uiLocations">
+                <option value="" disabled selected>Choose a Location</option>
+            </select>
+        </div>
+
+        <button class="btn" type="button" onclick="onClickedEstimatePrice()">Estimate Price</button>
+
+        <div id="uiEstimatedPrice" class="result"></div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
